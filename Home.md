@@ -4,7 +4,7 @@
 
 When you launch Raindrop Salad, this should be the first screen you see:
 
-![image alt text](https://coursework.cs.duke.edu/CompSci308_2017Spring/voogasalad_raindrop/raw/76ccfe1c7b97e0eaebbb7d777e86097830257725/tutorial/image_0.png)
+![image alt text](https://github.com/joshkopen/PlatformMaker/blob/master/images/background1.png)
 
 From here, you have 3 options:
 
